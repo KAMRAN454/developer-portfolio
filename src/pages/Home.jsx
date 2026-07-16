@@ -1,6 +1,6 @@
-import Background from "../components/Background/Background";
-import Navbar from "../components/Navbar/Navbar";
-import Hero from "../components/Hero/Hero";
+import Background from "../components/sections/Background/Background";
+import Navbar from "../components/layout/Navbar/Navbar";
+import Hero from "../components/sections/Hero/Hero";
 
 const Home = () => {
   return (

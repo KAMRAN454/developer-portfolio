@@ -1,24 +1,24 @@
+import { portfolio } from "../../../data/portfolio";
 import HeroButtons from "./HeroButtons";
 
 const HeroContent = () => {
   return (
     <div className="hero-content">
 
-      <p className="hero-small">
+      <span className="hero-small">
         👋 Hello, I'm
-      </p>
+      </span>
 
       <h1 className="hero-title">
-        MD KAMRAN
+        {portfolio.personal.name}
       </h1>
 
       <h2 className="hero-subtitle">
-        Python Full Stack Developer
+        {portfolio.personal.role}
       </h2>
 
       <p className="hero-description">
-        Building scalable web applications using Django,
-        React and modern web technologies.
+        {portfolio.personal.tagline}
       </p>
 
       <HeroButtons />
