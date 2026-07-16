@@ -28,6 +28,7 @@ const HeroImage = () => {
           key={skill.id}
           Icon={skill.icon}
           name={skill.name}
+          color={skill.color}
           style={positions[index]}
         />
       ))}
