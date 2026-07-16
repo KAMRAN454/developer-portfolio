@@ -1,4 +1,5 @@
 .skill-icon{
+    position:absolute;
     width:62px;
     height:62px;
     border-radius:50%;
@@ -14,4 +15,29 @@
 }
 .skill-icon:hover{
     transform:scale(1.15);
+    box-shadow:0 0 35px rgba(59,130,246,.45);
+}
+.python{
+    top:50%;
+    left:-35px;
+}
+.react{
+    top:15%;
+    left:20px;
+}
+.django{
+    top:15%;
+    right:20px;
+}
+.aws{
+    top:50%;
+    right:-35px;
+}
+.mysql{
+    bottom:15%;
+    right:20px;
+}
+.git{
+    bottom:15%;
+    left:20px;
 }

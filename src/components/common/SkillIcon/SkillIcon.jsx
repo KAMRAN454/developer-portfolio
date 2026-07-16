@@ -1,16 +1,12 @@
 import "./SkillIcon.css";
 
-const SkillIcon = ({ Icon, name, color, style }) => {
+const SkillIcon = ({ icon: Icon, color, name, className }) => {
   return (
     <div
-      className="skill-icon"
-      style={style}
+      className={`skill-icon ${className}`}
       title={name}
     >
-      <Icon
-        size={32}
-        color={color}
-      />
+      <Icon size={30} color={color} />
     </div>
   );
 };

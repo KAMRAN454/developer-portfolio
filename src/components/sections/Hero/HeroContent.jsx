@@ -1,10 +1,18 @@
+import { motion } from "framer-motion";
 import { portfolio } from "../../../data/portfolio";
 import HeroButtons from "./HeroButtons";
 
 const HeroContent = () => {
   return (
-    <div className="hero-content">
-
+    <motion.div
+      className="hero-content"
+      initial={{ opacity: 0, x: -80 }}
+      animate={{ opacity: 1, x: 0 }}
+      transition={{
+        duration: 0.8,
+        ease: "easeOut",
+      }}
+    >
       <span className="hero-small">
         👋 Hello, I'm
       </span>
@@ -22,8 +30,7 @@ const HeroContent = () => {
       </p>
 
       <HeroButtons />
-
-    </div>
+    </motion.div>
   );
 };
 
