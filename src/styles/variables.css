@@ -1,0 +1,17 @@
+:root{
+    --primary:#7C3AED;
+    --secondary:#3B82F6;
+
+    --background:#050816;
+    --surface:#111827;
+
+    --text:#ffffff;
+    --text-secondary:#9CA3AF;
+
+    --glass:rgba(255,255,255,.08);
+    --border:rgba(255,255,255,.12);
+
+    --shadow:0 8px 32px rgba(0,0,0,.35);
+
+    --radius:18px;
+}
