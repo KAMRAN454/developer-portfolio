@@ -1,0 +1,35 @@
+.skill-icon{
+
+    position:absolute;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+    background:rgba(255,255,255,.08);
+
+    -webkit-backdrop-filter:blur(12px);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.skill-icon:hover{
+
+    transform:scale(1.15);
+
+    background:#3B82F6;
+
+}
