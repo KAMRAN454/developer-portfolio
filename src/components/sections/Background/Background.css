@@ -1,55 +1,145 @@
 .background {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  z-index: -1;
-  background: #050816;
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -3;
+    background: #050816;
 }
 
-.blob {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: 0.4;
-  animation: float 15s ease-in-out infinite;
+/* ===========================
+   GRID
+=========================== */
+
+.grid{
+    position:absolute;
+    inset:0;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+
+    background-size:50px 50px;
+
+    -webkit-mask-image: radial-gradient(circle, white 35%, transparent 95%);
+    mask-image: radial-gradient(circle, white 35%, transparent 95%);
+
+    animation:gridMove 18s linear infinite;
 }
 
-.blob1 {
-  width: 350px;
-  height: 350px;
-  background: #7c3aed;
-  top: -80px;
-  left: -80px;
+/* ===========================
+   BLOBS
+=========================== */
+
+.blob{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:.45;
+
+    animation:float 18s ease-in-out infinite;
 }
 
-.blob2 {
-  width: 450px;
-  height: 450px;
-  background: #2563eb;
-  right: -100px;
-  top: 25%;
-  animation-delay: 5s;
+.blob1{
+
+    width:380px;
+    height:380px;
+
+    background:#7C3AED;
+
+    top:-100px;
+    left:-80px;
+
 }
 
-.blob3 {
-  width: 300px;
-  height: 300px;
-  background: #06b6d4;
-  left: 40%;
-  bottom: -120px;
-  animation-delay: 10s;
+.blob2{
+
+    width:500px;
+    height:500px;
+
+    background:#2563EB;
+
+    right:-120px;
+    top:18%;
+
+    animation-delay:6s;
 }
 
-@keyframes float {
-  0% {
-    transform: translate(0,0) scale(1);
-  }
+.blob3{
 
-  50% {
-    transform: translate(70px,-60px) scale(1.15);
-  }
+    width:320px;
+    height:320px;
 
-  100% {
-    transform: translate(0,0) scale(1);
-  }
+    background:#06B6D4;
+
+    left:42%;
+    bottom:-140px;
+
+    animation-delay:12s;
+}
+
+/* ===========================
+   NOISE
+=========================== */
+
+.noise{
+
+    position:absolute;
+    inset:0;
+
+    background-image:
+        radial-gradient(rgba(255,255,255,.03) 1px, transparent 1px);
+
+    background-size:4px 4px;
+
+    opacity:.12;
+
+    pointer-events:none;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes float{
+
+    0%{
+
+        transform:
+        translate(0,0)
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        translate(70px,-60px)
+        scale(1.18);
+
+    }
+
+    100%{
+
+        transform:
+        translate(0,0)
+        scale(1);
+
+    }
+
+}
+
+@keyframes gridMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(50px);
+
+    }
+
 }

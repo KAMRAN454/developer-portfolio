@@ -1,9 +1,14 @@
 import "./Button.css";
 
-const Button = ({ children, variant = "primary" }) => {
+const Button = ({
+  children,
+  variant = "primary",
+  onClick
+}) => {
   return (
-    <button className={`btn ${variant}`}>
-      {children}
+    <button
+      onClick={onClick} className={`btn ${variant}`}>
+      <span>{children}</span>
     </button>
   );
 };

@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import profile from "../../../assets/images/profile/profile.png";
+import { skills } from "../../../data/skills";
+import Orbit from "../../common/Orbit/Orbit";
 
 const HeroImage = () => {
   return (
@@ -8,9 +10,8 @@ const HeroImage = () => {
       initial={{ opacity: 0, scale: 0.8 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{
-        delay: 0.2,
         duration: 0.8,
-        ease: "easeOut",
+        delay: 0.2
       }}
     >
       <div className="image-ring"></div>
@@ -20,6 +21,8 @@ const HeroImage = () => {
         alt="Md Kamran"
         className="profile-image"
       />
+
+      <Orbit skills={skills} />
     </motion.div>
   );
 };

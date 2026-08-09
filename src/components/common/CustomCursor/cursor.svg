@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+        d="M10 6L46 38L31 41L38 58L28 62L21 45L10 54V6Z"
+        stroke="#00E5FF"
+        stroke-width="3"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        fill="rgba(0,229,255,0.05)"
+    />
+</svg>

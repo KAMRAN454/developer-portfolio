@@ -69,8 +69,8 @@
 
 .profile-image {
     position: relative;
-    width: 360px;
-    height: 360px;
+    width: 370px;
+    height: 370px;
     border-radius: 50%;
     object-fit: cover;
     z-index: 2;

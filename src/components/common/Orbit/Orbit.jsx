@@ -1,24 +1,35 @@
 import "./Orbit.css";
-const Orbit = ({
-    radius,
-    duration,
-    delay = 0,
-    children
-}) => {
-    return (
-        <div
-            className="orbit"
+import SkillIcon from "../SkillIcon/SkillIcon";
+
+const Orbit = ({ skills }) => {
+  const radius = 260;
+
+  return (
+    <div className="orbit">
+      {skills.map((skill, index) => {
+        const angle = (360 / skills.length) * index;
+
+        return (
+          <div
+            key={skill.id}
+            className="orbit-node"
             style={{
-                width: radius,
-                height: radius,
-                animationDuration: duration,
-                animationDelay: delay
+              transform: `rotate(${angle}deg)`
             }}
-        >
-            <div className="orbit-item">
-                {children}
+          >
+            <div
+              className="orbit-icon"
+              style={{
+                transform: `translateY(-${radius}px) rotate(-${angle}deg)`
+              }}
+            >
+              <SkillIcon {...skill} />
             </div>
-        </div>
-    );
+          </div>
+        );
+      })}
+    </div>
+  );
 };
+
 export default Orbit;
